@@ -49,6 +49,6 @@ group :development do
 end
 
 gem "pg", "~> 1.6"
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
