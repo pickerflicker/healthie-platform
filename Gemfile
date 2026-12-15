@@ -48,7 +48,7 @@ group :development do
   gem "web-console"
 end
 
-gem "pg", "~> 1.6"
+gem "pg", "~> 1.7"
 gem "redis", "~> 6.0"
 gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
